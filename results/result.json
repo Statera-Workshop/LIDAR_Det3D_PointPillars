@@ -1,0 +1,17 @@
+{
+ "name": "pcd4_pointpillars",
+ "group": "P4_LIDAR",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, Car 3D AP above 1 %",
+ "metric": "Car 3D AP R40 at IoU 0.7, moderate (%)",
+ "value": 81.39,
+ "chance": 1.0,
+ "first10_loss": 1.10478,
+ "last10_loss": 0.42404,
+ "gpu_h": 0.622,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 14:16",
+ "notes": "PointPillars (Lang et al. 2019); OpenPCDet pointpillar.yaml, 20 epochs, batch 8, no road planes; easy / moderate / hard 91.5262 / 81.3931 / 77.9729; seed 777"
+}
